@@ -23,39 +23,58 @@ I build practical AI systems in retrieval, computer vision, NLP and automation. 
 
 ## Work
 
-Selected work with source code and fuller portfolio notes linked from each entry.
+Four production focused systems, each with public code and a fuller portfolio entry.
 
-### 01 · NUML Academic Navigator
-
-Built a grounded assistant for student policy questions using 500 pages of institutional documents, with average query resolution time reduced by 40%.
-
-<sub>Python · LangChain · Groq · Llama API · Vector Database</sub>
-
-[Source code](https://github.com/Shehzad3684/NUML-Academic-Navigator) · [Portfolio](https://shehzad3684.github.io/Portfolio/#work)
-
-### 02 · GhostStick
-
-Mapped hand landmarks into a six dimensional control space for touchless interaction, sustaining 30 FPS at under 20 ms latency with 95% gesture accuracy in variable lighting.
-
-<sub>Python · OpenCV · MediaPipe</sub>
-
-[Source code](https://github.com/Shehzad3684/GhostStick) · [Portfolio](https://shehzad3684.github.io/Portfolio/#work)
-
-### 03 · Rate NUML.live
-
-Built an anonymous professor review platform with authenticated submissions, spam resistant moderation and a normalized SQL schema.
-
-<sub>Python · SQL · Data Pipelines</sub>
-
-[Source code](https://github.com/Shehzad3684/rate-numl) · [Portfolio](https://shehzad3684.github.io/Portfolio/#work)
-
-### 04 · FOX 3
-
-Built a concurrent file processing utility that runs 15 workflows in parallel, saving about 10 hours of manual data entry each week. Selected for presentation at the National AI Hackathon 2026.
-
-<sub>Python · NLP · Concurrency</sub>
-
-[Source code](https://github.com/Shehzad3684/FOX-3) · [Portfolio](https://shehzad3684.github.io/Portfolio/#work)
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/numl_dark.svg">
+        <img src="assets/cards/numl_light.svg" width="100%" alt="Animated diagram of policy documents flowing through connected knowledge nodes into a grounded answer store">
+      </picture>
+      <h3>NUML Academic Navigator</h3>
+      <p>A grounded assistant that answers student policy questions from institutional documents instead of model imagination.</p>
+      <p><b>500 pages ingested</b> · <b>40% faster resolution</b></p>
+      <p><sub>Python · LangChain · Groq · Llama API · Vector Database</sub></p>
+      <p><a href="https://github.com/Shehzad3684/NUML-Academic-Navigator">Source code</a> · <a href="https://shehzad3684.github.io/Portfolio/#work">Portfolio</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/ghoststick_dark.svg">
+        <img src="assets/cards/ghoststick_light.svg" width="100%" alt="Animated diagram of connected hand landmarks moving through a tracking space">
+      </picture>
+      <h3>GhostStick</h3>
+      <p>A touchless interface that maps hand landmarks into a six dimensional control space.</p>
+      <p><b>30 FPS sustained</b> · <b>Under 20 ms latency</b> · <b>95% gesture accuracy</b></p>
+      <p><sub>Python · OpenCV · MediaPipe</sub></p>
+      <p><a href="https://github.com/Shehzad3684/GhostStick">Source code</a> · <a href="https://shehzad3684.github.io/Portfolio/#work">Portfolio</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/rate_dark.svg">
+        <img src="assets/cards/rate_light.svg" width="100%" alt="Animated diagram of anonymous review rows with star ratings and moderation">
+      </picture>
+      <h3>Rate NUML.live</h3>
+      <p>An anonymous professor review platform with authenticated submissions, spam resistant moderation and a normalized SQL schema.</p>
+      <p><b>Anonymous by design</b> · <b>Spam resistant moderation</b></p>
+      <p><sub>Python · SQL · Data Pipelines</sub></p>
+      <p><a href="https://github.com/Shehzad3684/rate-numl">Source code</a> · <a href="https://shehzad3684.github.io/Portfolio/#work">Portfolio</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cards/fox_dark.svg">
+        <img src="assets/cards/fox_light.svg" width="100%" alt="Animated diagram of parallel streams flowing from one hub into processed documents">
+      </picture>
+      <h3>FOX 3</h3>
+      <p>A concurrent utility for large scale file processing and unstructured data parsing, selected for presentation at the National AI Hackathon 2026.</p>
+      <p><b>15 parallel workflows</b> · <b>10 hours saved weekly</b></p>
+      <p><sub>Python · NLP · Concurrency</sub></p>
+      <p><a href="https://github.com/Shehzad3684/FOX-3">Source code</a> · <a href="https://shehzad3684.github.io/Portfolio/#work">Portfolio</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Experience
 
@@ -76,14 +95,28 @@ Built a concurrent file processing utility that runs 15 workflows in parallel, s
 
 ## Capabilities
 
-Core tools used across the projects above.
-
-<p>
-  <b>Languages</b> Python · SQL · C++<br>
-  <b>AI and machine learning</b> PyTorch · TensorFlow · LangChain · Hugging Face · Vector databases<br>
-  <b>Vision and data</b> OpenCV · MediaPipe · pandas · NumPy · Exploratory data analysis<br>
-  <b>Tools</b> Git · Linux · Docker · Streamlit
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b>Languages</b><br>
+      Python · SQL · C++
+    </td>
+    <td width="50%" valign="top">
+      <b>AI and machine learning</b><br>
+      PyTorch · TensorFlow · LangChain · Hugging Face · Vector databases
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Vision and data</b><br>
+      OpenCV · MediaPipe · pandas · NumPy · Exploratory data analysis
+    </td>
+    <td width="50%" valign="top">
+      <b>Tools</b><br>
+      Git · Linux · Docker · Streamlit
+    </td>
+  </tr>
+</table>
 
 ## Contact
 
