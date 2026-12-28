@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="132" viewBox="0 0 640 132" role="img">
+  <defs><linearGradient id="btnGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#232B38"/><stop offset="100%" stop-color="#05080F"/></linearGradient></defs>
+  <rect x="4" y="4" width="632" height="124" rx="62" fill="url(#btnGrad)" stroke="#39465A" stroke-width="3"/>
+  <circle cx="62" cy="66" r="16" fill="#FBBF24"/><circle cx="62" cy="66" r="6" fill="#FFFFFF"/>
+  <text x="104" y="84" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="0.5" fill="#FFFFFF">Download Resume</text>
+  <text x="582" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#D7DEE8">↗</text>
+</svg>
