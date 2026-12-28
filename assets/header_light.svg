@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="472" viewBox="0 0 1600 472" role="img">
+  <circle cx="1180" cy="56" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1180" cy="104" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1180" cy="152" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1236" cy="56" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1236" cy="104" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1236" cy="152" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1292" cy="56" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1292" cy="104" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1292" cy="152" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1348" cy="56" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1348" cy="104" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1348" cy="152" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1404" cy="56" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1404" cy="104" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1404" cy="152" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1460" cy="56" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1460" cy="104" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1460" cy="152" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1516" cy="56" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1516" cy="104" r="2.5" fill="#8A97A5" opacity="0.35"/><circle cx="1516" cy="152" r="2.5" fill="#8A97A5" opacity="0.35"/>
   <g opacity="1">
     <animate attributeName="opacity" values="0;1" dur="0.9s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" values="-18 0;0 0" dur="0.9s" fill="freeze"/>
@@ -6,10 +7,15 @@
     <text x="84" y="222" font-family="Arial, Helvetica, sans-serif" font-size="128" font-weight="800" letter-spacing="-1" fill="#111827">Shehzad Waseem</text>
     <rect x="90" y="258" width="132" height="8" fill="#0F766E"><animate attributeName="width" values="36;132" dur="1.1s" begin="0.25s" fill="freeze"/></rect>
     <text x="88" y="332" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#4B5563">Retrieval, vision and automation systems built for real use.</text>
-    <text x="88" y="388" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="3" fill="#8A97A5">RETRIEVAL AUGMENTED GENERATION · COMPUTER VISION · AUTOMATION</text>
+    <text x="88" y="392" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" letter-spacing="3" fill="#0F766E">NOW BUILDING</text>
+    <text x="302" y="392" opacity="1" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#111827">Retrieval Augmented Generation<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.3;0.38;1" dur="6s" begin="0s" repeatCount="indefinite"/></text><text x="302" y="392" opacity="0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#111827">Real time Computer Vision<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.3;0.38;1" dur="6s" begin="2s" repeatCount="indefinite"/></text><text x="302" y="392" opacity="0" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#111827">Concurrent Automation Workflows<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.3;0.38;1" dur="6s" begin="4s" repeatCount="indefinite"/></text>
+    <line x1="88" y1="424" x2="1512" y2="424" stroke="#8A97A5" stroke-width="2" opacity="0.65"/>
+    <line x1="304" y1="418" x2="304" y2="431" stroke="#8A97A5" stroke-width="2"/><line x1="650" y1="418" x2="650" y2="431" stroke="#8A97A5" stroke-width="2"/><line x1="1000" y1="418" x2="1000" y2="431" stroke="#8A97A5" stroke-width="2"/><line x1="1350" y1="418" x2="1350" y2="431" stroke="#8A97A5" stroke-width="2"/>
+    <circle cx="88" cy="424" r="6" fill="#0F766E"><animateMotion dur="7s" repeatCount="indefinite" path="M88 424 L1512 424"/></circle>
   </g>
   <g opacity="1">
     <animate attributeName="opacity" values="0.55;1;0.55" dur="4s" repeatCount="indefinite"/>
+    <rect x="1432" y="52" width="80" height="80" fill="#111827" opacity="0.08"/>
     <rect x="1432" y="52" width="80" height="80" fill="none" stroke="#8A97A5" stroke-width="2"/>
     <text x="1472" y="104" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="800" letter-spacing="1" fill="#111827">SW</text>
   </g>

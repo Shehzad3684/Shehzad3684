@@ -21,6 +21,13 @@ I build practical AI systems in retrieval, computer vision, NLP and automation. 
   <b>Focus</b> Retrieval Augmented Generation, Computer Vision, NLP and Automation
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/system_dark.svg">
+  <img src="assets/system_light.svg" width="100%" alt="Animated diagram showing knowledge retrieval, perception tracking and automation workflows moving from input to outcome">
+</picture>
+
+<p><sub><b>01 · SELECTED WORK</b></sub></p>
+
 ## Work
 
 Four production focused systems, each with public code and a fuller portfolio entry.
@@ -76,22 +83,35 @@ Four production focused systems, each with public code and a fuller portfolio en
   </tr>
 </table>
 
+<p><sub><b>02 · EXPERIENCE</b></sub></p>
+
 ## Experience
 
-<p>
-  <b>Undergraduate Research Assistant</b>, NUML · 2025 to present<br>
-  Research on machine learning frameworks for scalable academic data processing and grounded conversational systems.
-</p>
+<table width="100%">
+  <tr>
+    <td width="28%" valign="top"><b>2025 to present</b></td>
+    <td valign="top">
+      <b>Undergraduate Research Assistant</b>, NUML<br>
+      Research on machine learning frameworks for scalable academic data processing and grounded conversational systems.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Jan 2026 to Mar 2026</b></td>
+    <td valign="top">
+      <b>AI Intern</b>, Goldman Sachs<br>
+      Applied machine learning experience in a simulated corporate environment, including analysis of large financial datasets.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>2024 to 2028</b></td>
+    <td valign="top">
+      <b>BS Artificial Intelligence</b>, National University of Modern Languages<br>
+      Coursework includes machine learning, computer vision, NLP, software engineering and vector databases.
+    </td>
+  </tr>
+</table>
 
-<p>
-  <b>AI Intern</b>, Goldman Sachs · Jan 2026 to Mar 2026<br>
-  Applied machine learning experience in a simulated corporate environment, including analysis of large financial datasets.
-</p>
-
-<p>
-  <b>BS Artificial Intelligence</b>, National University of Modern Languages · 2024 to 2028<br>
-  Coursework includes machine learning, computer vision, NLP, software engineering and vector databases.
-</p>
+<p><sub><b>03 · CAPABILITIES</b></sub></p>
 
 ## Capabilities
 
@@ -118,7 +138,9 @@ Four production focused systems, each with public code and a fuller portfolio en
   </tr>
 </table>
 
-## Contact
+<p><sub><b>04 · CONTACT</b></sub></p>
+
+## Have a problem worth solving with AI?
 
 For opportunities or collaborations, email me at [thedownloader049@gmail.com](mailto:thedownloader049@gmail.com).
 
